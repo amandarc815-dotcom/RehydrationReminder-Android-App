@@ -27,7 +27,7 @@ Login Screen (login.png)
 
 Login With Dropdown Menu 
 
-Login Shows Error Messages
+Login Shows Error Messages (loginshowserrormsg.png)
 
 Registration Screen
 
