@@ -23,13 +23,13 @@ Technologies Used for the Project
    
 App Screenshots
 
-Login Screen (login.png)
+Login Screen (login.png) 
 
 Login With Dropdown Menu (loginwithdropdownmenu.png)
 
 Login Shows Error Messages (loginshowserrormsg.png)
 
-Registration Screen
+Registration Screen (registration.png)
 
 Water Intake Screen
 
