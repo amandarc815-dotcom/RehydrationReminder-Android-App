@@ -1,0 +1,37 @@
+<resources>
+    <!-- App name -->
+    <string name="app_name">Rehydration Reminder</string>
+
+    <!--Login screen-->
+    <string name="User_name">Enter your Username</string>
+    <string name="Password">Enter your Password</string>
+    <string name="Login_button">Login</string>
+    <string name="Create_account_text">Create Account</string>
+
+    <!-- Genders-->
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="Login_failed">Worrong username or Password plaese try again!</string>
+    <string name="Login_success">You have logged in Successful!</string>
+
+    <!--Registration page-->
+    <string name="creat_username">Create your Username</string>
+    <string name ="creat_password">Create your Password</string>
+    <string name="creat_confirm_password">Confirm your Password</string>
+    <string name="register_button">Register</string>
+    <string name="account_created">Account created successfully!</string>"
+
+
+
+    <!-- A hint for user to select their gender -->
+    <string name="select_age">Select your age</string>
+
+    <!-- Messages screen to display water intake reminder -->
+    <string name="rehydration_Reminder_Hint">Stay hydrated and do not forget to drink water each day!</string>
+    <string name="rehydration_Text">You will see a water intake reminder here</string>
+
+
+    <!-- A back button to return to login screen -->
+    <string name="back_button">Back</string>
+
+</resources>

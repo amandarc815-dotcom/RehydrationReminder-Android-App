@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <!-- Define the string array for ages -->
+    <string-array name="ages_arrays">
+        <item>Infants(0 to 6 months)</item>
+        <item>Babies(6 months to 1 year)</item>
+        <item>Children(1 to 8 years)</item>
+        <item>Preteens/Teens(9 to 13 years)</item>
+        <item>Adults(14+ years)</item>
+        <item>Pregnancy and Breastfeeding</item>
+    </string-array>
+
+    <!-- Define the string array for Female vaoules -->
+    <string-array name="vaoules_Female">
+        <item>24 fl. oz. </item>
+        <item>27 fl. oz. </item>
+        <item>32 to 40 fl. oz. (4 to 5 cups)</item>
+        <item>40 to 48 fl. oz. (5 to 6 cups)</item>
+        <item>64 oz. (8 cups)</item>
+        <item>72 to 80 fl. oz. (9 to 10 cups)</item>
+    </string-array>
+
+    <!-- Define the string array for Male vaoules -->
+    <string-array name="vaoules_Male">
+        <item>24 fl. oz. </item>
+        <item>27 fl. oz. </item>
+        <item>32 to 40 fl. oz. (4 to 5 cups)</item>
+        <item>48 fl. oz. (6 cups)</item>
+        <item>80 fl. oz. (10 cups)</item>
+    </string-array>
+
+</resources>
