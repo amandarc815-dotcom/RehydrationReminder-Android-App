@@ -31,7 +31,7 @@ Login Shows Error Messages (loginshowserrormsg.png)
 
 Registration Screen (registration.png)
 
-Water Intake Screen
+Water Intake Screen (waterintake.png)
 
 
    
