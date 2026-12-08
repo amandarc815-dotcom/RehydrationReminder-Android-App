@@ -25,7 +25,8 @@ App Screenshots
 
 Login Screen (login.png) 
 
-Login With Dropdown Menu (loginwithdropdownmenu.png)
+Login With Dropdown Menu 
+![Login With Dropdown Menu](loginwithdropdownmenu.png)
 
 Login Shows Error Messages (loginshowserrormsg.png)
 
