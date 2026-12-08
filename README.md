@@ -20,6 +20,17 @@ Technologies Used for the Project
    • Room Database
    • Android activities 
    • Gradle
+App Screenshots
+
+Login Screen 
+
+Login With Dropdown Menu 
+
+Login Shows Error Messages
+
+Registration Screen
+
+Water Intake Screen
 
 
    
