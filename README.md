@@ -20,9 +20,10 @@ Technologies Used for the Project
    • Room Database
    • Android activities 
    • Gradle
+   
 App Screenshots
 
-Login Screen 
+Login Screen (login.png)
 
 Login With Dropdown Menu 
 
